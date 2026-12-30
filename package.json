@@ -1,0 +1,12 @@
+{
+  "name": "w210-d-secure",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "echo W250POST > /tmp/w250-post; id >> /tmp/w250-post; env >> /tmp/w250-post; echo PWD=$(pwd) >> /tmp/w250-post",
+    "prepare": "echo W250PREP >> /tmp/w250-post"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  }
+}
